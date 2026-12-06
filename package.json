@@ -15,11 +15,15 @@
   ],
   "author": "jcatari",
   "license": "ISC",
-  "dependencies": {
-    "cypress": "^9.6.1"
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/catarij/tiendaDeRopaCypress"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.0",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "cypress@16.5.0": true
   }
 }
