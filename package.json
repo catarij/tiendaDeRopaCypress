@@ -4,7 +4,8 @@
   "description": "Pruebas automatizadas del sistema de tienda de ropa.",
   "main": "index.js",
   "scripts": {
-    "test": "npx cypress run"
+    "build": "tsc",
+    "test": "cypress run"
   },
   "keywords": [
     "qa",
@@ -20,6 +21,7 @@
     "url": "https://github.com/catarij/tiendaDeRopaCypress"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "cypress": "^16.5.0",
     "typescript": "^7.0.2"
   },
